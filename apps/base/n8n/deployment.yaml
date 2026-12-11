@@ -18,7 +18,7 @@ spec:
         runAsGroup: 1000
       containers:
         - name: n8n
-          image: ghcr.io/n8n-io/n8n:3.5.3
+          image: ghcr.io/n8n-io/n8n:3.6.2
           ports:
             - containerPort: 5678
           envFrom:
